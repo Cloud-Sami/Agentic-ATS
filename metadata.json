@@ -1,0 +1,6 @@
+{
+  "name": "Shortlist — Agentic Applicant Tracking System",
+  "description": "Multi-company agentic Applicant Tracking System with PostgreSQL persistence, role-based access, bulk resume parsing with OCR fallback, hybrid BM25 and dense RRF retrieval, 7-stage agent traces, verbatim evidence verification, human approval controls, model registry, audit logs, and evaluation harness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
